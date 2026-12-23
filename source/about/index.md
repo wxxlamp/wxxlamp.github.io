@@ -2,10 +2,10 @@
 title: 王星星
 date: 2024-01-01
 layout: about
-description: 王星星，阿里巴巴工程师，香港科技大学计算机科学与技术全日制硕士、郑州大学软件工程本科。关注金融系统与 AI Agent。
+description: 王星星，阿里巴巴工程师、AgentScope Committer，香港科技大学计算机科学与技术全日制硕士、郑州大学软件工程本科。关注金融系统与 AI Agent。
 ---
 
-我是**王星星**，目前在[阿里巴巴](https://www.alibabagroup.com/zh-CN)从事淘天场景金融系统与 AI Agent 的研发。我的工作曾涉及[国际化](/2026/01/04/cross-border-ecommerce-transaction-flow/)和[交易资金](/2025/09/17/what-is-digtal-rmb/)两个方向，未来希望进一步专注于 AI Agent 的工程化与业务应用。
+我是**王星星**，目前在[阿里巴巴](https://www.alibabagroup.com/zh-CN)从事淘天场景金融系统与 AI Agent 的研发。我也是 [AgentScope](https://github.com/agentscope-ai/agentscope) 的 Committer。我的工作曾涉及[国际化](/2026/01/04/cross-border-ecommerce-transaction-flow/)和[交易资金](/2025/09/17/what-is-digtal-rmb/)两个方向，未来希望进一步专注于 AI Agent 的工程化与业务应用。
 
 我于 2025 年获得[香港科技大学](https://hkust.edu.hk/zh-hans)计算机科学与技术硕士学位（全日制，2024—2025），此前于 2021 年毕业于[郑州大学](https://www.zzu.edu.cn/)软件工程专业（2017—2021）。
 

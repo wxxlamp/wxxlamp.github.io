@@ -2,11 +2,11 @@
 title: Sibo Wang
 date: 2024-01-01
 layout: about
-description: Sibo Wang is an engineer at Alibaba, working on financial systems and AI agents. He holds degrees from HKUST and Zhengzhou University.
+description: Sibo Wang is an AgentScope committer and an engineer at Alibaba working on financial systems and AI agents. He holds degrees from HKUST and Zhengzhou University.
 lang: en
 ---
 
-I’m **Sibo Wang**, an engineer at [Alibaba](https://www.alibabagroup.com/en-US), developing financial systems and AI agents for Taobao and Tmall. My previous work spans [international commerce](/en/2026/01/04/cross-border-ecommerce-transaction-flow/) and [transaction fund management](/en/2025/09/17/what-is-digtal-rmb/). I’m looking to focus more deeply on building AI agents for production and applying them to business needs.
+I’m **Sibo Wang**, an engineer at [Alibaba](https://www.alibabagroup.com/en-US), developing financial systems and AI agents for Taobao and Tmall. I’m also a committer on [AgentScope](https://github.com/agentscope-ai/agentscope). My previous work spans [international commerce](/en/2026/01/04/cross-border-ecommerce-transaction-flow/) and [transaction fund management](/en/2025/09/17/what-is-digtal-rmb/). I’m looking to focus more deeply on building AI agents for production and applying them to business needs.
 
 I received an MSc in Information Technology from the [Hong Kong University of Science and Technology](https://hkust.edu.hk/) in 2025 (full-time, 2024–2025), following a bachelor’s degree in Software Engineering from [Zhengzhou University](https://english.zzu.edu.cn/) in 2021 (2017–2021).
 
